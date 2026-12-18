@@ -4,6 +4,8 @@ Mapa da frota ao vivo: cinco veículos rodando as rotas do dia, pedido novo enca
 
 Projeto autoral de [Nathan Neemias](https://github.com/nathan-neemias) para mostrar como penso produto. **Todos os dados e o mapa são fictícios.**
 
+Veja rodando, como vídeo e em tela cheia, em [nathanneemias.netlify.app](https://nathanneemias.netlify.app/#sistemas).
+
 ![Rota depois de otimizar](docs/tela.png)
 
 ## O que funciona
