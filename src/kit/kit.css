@@ -1,0 +1,9 @@
+/* Shared pieces for the demo systems: tour cursor, caption, toast. Each app sets --tk-ink for the caption. */
+.tk-cursor{position:absolute;left:0;top:0;z-index:30;pointer-events:none;transition:transform .8s cubic-bezier(.45,0,.2,1);filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.tk-click{position:absolute;left:-14px;top:-14px;width:30px;height:30px;border-radius:50%;border:2px solid;animation:tkclk .7s .55s ease-out both}
+@keyframes tkclk{from{transform:scale(.2);opacity:1}to{transform:scale(1.6);opacity:0}}
+.tk-caption{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:var(--tk-ink,rgba(15,23,42,.9));color:#fff;padding:9px 18px;border-radius:99px;font-weight:600;font-size:13.5px;z-index:29;white-space:nowrap;pointer-events:none;animation:tkcap .5s cubic-bezier(.2,.8,.2,1) both;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+@keyframes tkcap{from{opacity:0;transform:translate(-50%,8px)}}
+.tk-toast{position:absolute;left:50%;top:76px;transform:translateX(-50%);background:var(--tk-ink,#0f172a);color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;font-size:13px;z-index:28;animation:tktoast 2.8s ease both;white-space:nowrap}
+@keyframes tktoast{0%{opacity:0;transform:translate(-50%,-10px)}10%,85%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
+.is-demo,.is-demo *{cursor:default!important}
